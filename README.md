@@ -22,7 +22,7 @@ An end-to-end machine learning pipeline designed to detect fraudulent transactio
 
 2. Open fraud_analysis.ipynb in Jupyter and run all cells.
 
-🛠️ Tech Stack
+ Tech Stack
 Python
 
 Pandas & NumPy (Data Manipulation)
